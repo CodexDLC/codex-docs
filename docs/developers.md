@@ -14,6 +14,7 @@ This page is the quiet entrance to the internal documentation that lives in the 
 - [Navigation Standard](standards/navigation-standard.md)
 - [Cross-linking Standard](standards/cross-linking-standard.md)
 - [Versioning Standard](standards/versioning-standard.md)
+- [Internal Library Dependency Policy](ecosystem/version-policy.md#internal-python-library-dependencies)
 - [Changelog and Roadmap Standard](standards/changelog-roadmap-standard.md)
 
 ## ADR
